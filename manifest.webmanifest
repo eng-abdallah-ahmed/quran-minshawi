@@ -1,0 +1,20 @@
+{
+  "name": "القرآن الكريم — المنشاوي",
+  "short_name": "القرآن",
+  "description": "القرآن الكريم كامل بصوت الشيخ محمد صديق المنشاوي، يشتغل بدون نت بعد أول تشغيل.",
+  "id": "/quran-minshawi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e17",
+  "theme_color": "#0a0e17",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["education", "books", "lifestyle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
